@@ -36,7 +36,7 @@
   "dependencies": {
     "eslint": "^8.49.0",
     "material-icons": "^1.13.11",
-    "mocha": "^10.2.0",
+    "mocha": "^10.8.2",
     "pocketbase": "^0.18.0",
     "tiny-segmenter": "^0.2.0"
   }
